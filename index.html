@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de Kauã Neres Souza — Desenvolvedor Fullstack. RU 4972324."
+    />
+    <title>kauã neres — portfólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <a href="#sobre" class="nav-brand">
+        KAUÃ NERES
+        <span class="nav-ru">RU 4972324</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#sobre">sobre</a></li>
+        <li><a href="#formacao">formação</a></li>
+        <li><a href="#portfolio">portfólio</a></li>
+        <li><a href="#contato">contato</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Alternar tema">[claro]</button>
+        <button id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+          [menu]
+        </button>
+      </div>
+    </nav>
+
+    <div
+      id="mobile-menu"
+      class="nav-mobile"
+      role="navigation"
+      aria-label="Navegação mobile"
+    >
+      <a href="#sobre">sobre</a>
+      <a href="#formacao">formação</a>
+      <a href="#portfolio">portfólio</a>
+      <a href="#contato">contato</a>
+    </div>
+
+    <main>
+      <section id="sobre">
+        <pre class="ascii-header" aria-hidden="true">
+    ___    __                __     __  ___
+   /   |  / /_  ____  __  __/ /_   /  |/  /__
+  / /| | / __ \/ __ \/ / / / __/  / /|_/ / _ \
+ / ___ |/ /_/ / /_/ / /_/ / /_   / /  / /  __/
+/_/  |_/_.___/\____/\__,_/\__/  /_/  /_/\___/
+      </pre
+        >
+
+        <div class="ru-badge">registro universitário: <span>4972324</span></div>
+
+        <h2 class="section-header">## sobre mim</h2>
+
+        <div class="hero-intro">
+          <p>
+            Olá. Sou <span class="highlight">Kauã Neres Souza</span>,
+            desenvolvedor fullstack e estudante de
+            <span class="highlight">Ciência da Computação na UNINTER</span>.
+            Moro em Jucurucu, uma pequena cidade no interior da Bahia, onde até
+            pouco tempo atrás a maioria das pessoas nem sequer tinha acesso à
+            internet.
+          </p>
+          <p>
+            Sempre fui o "nerd" da turma. Como era difícil encontrar alguém com
+            os mesmos interesses, aprendi tudo que pude por conta própria.
+            Cursos da Alura, Filipe Deschamps e Fabio Akita foram os mentores
+            que nunca tive presencialmente.
+          </p>
+          <p>
+            Antes de conseguir meu primeiro emprego como dev, 2025 me levou por
+            alguns desvios: entregador de e-commerce, atendente de uma loja de
+            peças de moto e professor de artes para o ensino fundamental. Cada
+            experiência me ensinou algo, mas é no código que eu me encontro.
+          </p>
+        </div>
+
+        <div class="uptime-box" aria-live="polite">
+          <span class="uptime-prompt">$ uptime como dev</span>
+          <div class="uptime-value" id="uptime-value"><span>—</span></div>
+          <div class="uptime-since">desde 2025-01-01</div>
+        </div>
+
+        <div class="social-links">
+          <a
+            href="https://github.com/KNereSouza"
+            target="_blank"
+            rel="noopener noreferrer"
+            >github</a
+          >
+          <a
+            href="https://linkedin.com/in/kneresouza"
+            target="_blank"
+            rel="noopener noreferrer"
+            >linkedin</a
+          >
+          <a href="mailto:professional.neresk@gmail.com">e-mail</a>
+        </div>
+
+        <hr class="divider" />
+        <h2 class="section-header">## experiência</h2>
+
+        <div class="exp-item">
+          <button class="exp-toggle" type="button" aria-expanded="false">
+            <div class="exp-header">
+              <span class="exp-title"
+                >Desenvolvedor Fullstack
+                <span class="exp-company">@ Resolva AI</span></span
+              >
+              <span class="exp-icon">[+]</span>
+            </div>
+            <span class="exp-period">nov 2025 – presente</span>
+          </button>
+          <div class="exp-body" style="max-height: 0">
+            <p>
+              Construção de soluções com IA para atendimento ao cliente e
+              vendas. Desenvolvimento de agentes de IA e APIs com Python,
+              FastAPI, NestJS e LangChain. Trabalho no frontend com React e
+              Next.js, focado em integrações escaláveis e prontas para produção.
+            </p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <button class="exp-toggle" type="button" aria-expanded="false">
+            <div class="exp-header">
+              <span class="exp-title"
+                >Desenvolvedor Fullstack
+                <span class="exp-company">@ BNF Tec</span></span
+              >
+              <span class="exp-icon">[+]</span>
+            </div>
+            <span class="exp-period">out 2025 – presente</span>
+          </button>
+          <div class="exp-body" style="max-height: 0">
+            <p>
+              Desenvolvimento de aplicações web e automações inteligentes com
+              Python (FastAPI) e Node.js no backend, React e Next.js no
+              frontend. Integração de soluções de IA generativa para otimizar
+              fluxos de negócio. Contribuição em decisões de arquitetura,
+              padrões de código e pipelines de CI/CD.
+            </p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <button class="exp-toggle" type="button" aria-expanded="false">
+            <div class="exp-header">
+              <span class="exp-title"
+                >Desenvolvedor Freelancer
+                <span class="exp-company">@ Autônomo</span></span
+              >
+              <span class="exp-icon">[+]</span>
+            </div>
+            <span class="exp-period">jan 2025 – presente</span>
+          </button>
+          <div class="exp-body" style="max-height: 0">
+            <p>
+              Construção de soluções web personalizadas para clientes: APIs,
+              desenvolvimento frontend e backend, integração com bancos de
+              dados, autenticação e segurança. Entrega de projetos funcionais e
+              bem documentados alinhados aos objetivos do negócio.
+            </p>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <button class="exp-toggle" type="button" aria-expanded="false">
+            <div class="exp-header">
+              <span class="exp-title"
+                >Professor de Artes
+                <span class="exp-company">@ E. M. Cecília Meireles</span></span
+              >
+              <span class="exp-icon">[+]</span>
+            </div>
+            <span class="exp-period">mai 2025 – out 2025</span>
+          </button>
+          <div class="exp-body" style="max-height: 0">
+            <p>
+              Ministrei aulas de artes para turmas do ensino fundamental.
+              Planejamento de conteúdo alinhado às diretrizes educacionais,
+              promovendo o pensamento crítico e a participação ativa dos alunos.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="formacao">
+        <h2 class="section-header">## formação</h2>
+
+        <div class="education-item">
+          <div class="edu-degree">Bacharelado em Ciência da Computação</div>
+          <div class="edu-institution">
+            UNINTER — Centro Universitário Internacional
+          </div>
+          <div class="edu-period">2024 – cursando</div>
+          <div class="edu-desc">
+            Algoritmos, estruturas de dados, engenharia de software, sistemas
+            operacionais, bancos de dados e redes de computadores. Complementado
+            por intensa aprendizagem autodidata e experiência profissional.
+          </div>
+        </div>
+
+        <hr class="divider" />
+        <h2 class="section-header">## tecnologias</h2>
+
+        <div class="filter-row">
+          <button class="filter-btn active" data-category="all">/todas</button>
+          <button class="filter-btn" data-category="languages">
+            /linguagens
+          </button>
+          <button class="filter-btn" data-category="frontend">/frontend</button>
+          <button class="filter-btn" data-category="backend">/backend</button>
+          <button class="filter-btn" data-category="databases">/bancos</button>
+          <button class="filter-btn" data-category="infra">/infra</button>
+          <button class="filter-btn" data-category="ai">/ia</button>
+        </div>
+
+        <div class="stack-list">
+          <div class="stack-group" data-category="languages">
+            <span class="stack-label">linguagens</span>
+            <span class="stack-techs">TypeScript, JavaScript, Python, SQL</span>
+          </div>
+          <div class="stack-group" data-category="frontend">
+            <span class="stack-label">frontend</span>
+            <span class="stack-techs"
+              >React, Next.js, Tailwind CSS, HTML5, CSS3</span
+            >
+          </div>
+          <div class="stack-group" data-category="backend">
+            <span class="stack-label">backend</span>
+            <span class="stack-techs"
+              >Node.js, NestJS, FastAPI, SQLAlchemy, Alembic</span
+            >
+          </div>
+          <div class="stack-group" data-category="auth">
+            <span class="stack-label">auth</span>
+            <span class="stack-techs">JWT, OAuth 2.0, GitHub OAuth</span>
+          </div>
+          <div class="stack-group" data-category="databases">
+            <span class="stack-label">bancos</span>
+            <span class="stack-techs">PostgreSQL, SQLite, MongoDB</span>
+          </div>
+          <div class="stack-group" data-category="infra">
+            <span class="stack-label">infra</span>
+            <span class="stack-techs">Docker, Linux, Git, GCP, Cloudflare</span>
+          </div>
+          <div class="stack-group" data-category="ai">
+            <span class="stack-label">ia</span>
+            <span class="stack-techs">OpenAI, Gemini, Claude, LangChain</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio">
+        <h2 class="section-header">## portfólio</h2>
+
+        <div class="project-card">
+          <p class="project-name">kneresz.com</p>
+          <p class="project-desc">
+            Blog pessoal e portfólio. Next.js + FastAPI + PostgreSQL +
+            Cloudflare R2. Estética monospace, arte ASCII, modo de escrita zen,
+            GitHub OAuth, tema claro/escuro.
+          </p>
+          <p class="project-tech">
+            Next.js, FastAPI, PostgreSQL, SQLAlchemy, Docker, Cloudflare R2
+          </p>
+          <div class="project-links">
+            <a
+              href="https://github.com/KNereSouza/client-kneresz"
+              target="_blank"
+              rel="noopener noreferrer"
+              >[cliente]</a
+            >
+            <a
+              href="https://github.com/KNereSouza/server-kneresz"
+              target="_blank"
+              rel="noopener noreferrer"
+              >[servidor]</a
+            >
+          </div>
+        </div>
+
+        <div class="project-card">
+          <p class="project-name">NewsHub API</p>
+          <p class="project-desc">
+            Serviço backend para um sistema de gerenciamento de notícias.
+            Autenticação de usuários, controle de acesso baseado em papéis
+            (RBAC) e CRUD completo para notícias.
+          </p>
+          <p class="project-tech">
+            Node.js, Express, Sequelize, PostgreSQL, JWT
+          </p>
+          <div class="project-links">
+            <a
+              href="https://github.com/KNereSouza/news-hub-api"
+              target="_blank"
+              rel="noopener noreferrer"
+              >[código]</a
+            >
+          </div>
+        </div>
+
+        <div class="project-card">
+          <p class="project-name">Transcrybe.AI</p>
+          <p class="project-desc">
+            API REST que orquestra transcrição e sumarização de vídeos do
+            YouTube via IA. Suporta OpenAI Whisper/GPT e Google Gemini como
+            backends.
+          </p>
+          <p class="project-tech">
+            Node.js, Express, OpenAI, Google Gemini, ytdl-core
+          </p>
+          <div class="project-links">
+            <a
+              href="https://github.com/KNereSouza/transcrybe.ai"
+              target="_blank"
+              rel="noopener noreferrer"
+              >[código]</a
+            >
+          </div>
+        </div>
+
+        <div class="project-card">
+          <p class="project-name">kneres.com.br</p>
+          <p class="project-desc">
+            Portfólio pessoal anterior e presença profissional. Design limpo
+            exibindo trabalhos de desenvolvimento de software e design.
+          </p>
+          <p class="project-tech">React, TypeScript, Vite, Tailwind CSS</p>
+          <div class="project-links">
+            <a
+              href="https://github.com/KNereSouza/kneres.com.br"
+              target="_blank"
+              rel="noopener noreferrer"
+              >[código]</a
+            >
+          </div>
+        </div>
+
+        <div class="project-card">
+          <p class="project-name">kauaneres (este site)</p>
+          <p class="project-desc">
+            Portfólio acadêmico — atividade prática de Fundamentos da
+            Programação Web. HTML5, CSS3 e JavaScript puro, sem frameworks. Tema
+            claro/escuro, menu mobile, validação de formulário e modal de
+            confirmação.
+          </p>
+          <p class="project-tech">HTML5, CSS3, JavaScript (ES6+)</p>
+          <div class="project-links">
+            <a
+              href="https://github.com/KNereSouza/kauaneres"
+              target="_blank"
+              rel="noopener noreferrer"
+              >[código]</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="contato">
+        <h2 class="section-header">## contato</h2>
+
+        <p style="color: var(--muted); font-size: 12px; margin-bottom: 1.25rem">
+          Entre em contato pelo formulário abaixo ou diretamente pelos meus
+          canais.
+        </p>
+
+        <div class="contact-info">
+          <div>
+            <span class="label">github: </span
+            ><a
+              href="https://github.com/KNereSouza"
+              target="_blank"
+              rel="noopener noreferrer"
+              >KNereSouza</a
+            >
+          </div>
+          <div>
+            <span class="label">linkedin: </span
+            ><a
+              href="https://linkedin.com/in/kneresouza"
+              target="_blank"
+              rel="noopener noreferrer"
+              >kneresouza</a
+            >
+          </div>
+          <div>
+            <span class="label">e-mail: </span
+            ><a href="mailto:professional.neresk@gmail.com"
+              >professional.neresk@gmail.com</a
+            >
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">nome</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Seu nome completo"
+              autocomplete="name"
+            />
+            <span class="error-msg" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">e-mail</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="usuario@dominio.com"
+              autocomplete="email"
+            />
+            <span class="error-msg" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">mensagem</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Escreva sua mensagem aqui..."
+            ></textarea>
+            <span class="error-msg" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn-submit">[enviar mensagem]</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>KAUÃ NERES SOUZA &mdash; <strong>RU 4972324</strong> &mdash; 2025</p>
+      <p style="margin-top: 0.25rem">
+        <a
+          href="https://github.com/KNereSouza/kauaneres"
+          target="_blank"
+          rel="noopener noreferrer"
+          >[ver código-fonte]</a
+        >
+      </p>
+    </footer>
+
+    <div
+      id="modal-overlay"
+      class="modal-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-box">
+        <p class="modal-title" id="modal-title">// mensagem enviada</p>
+        <p class="modal-body">
+          Sua mensagem foi recebida com sucesso.<br />
+          Responderei o mais breve possível.
+        </p>
+        <button id="modal-close" class="modal-close">[fechar]</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
