@@ -58,6 +58,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
   sections.forEach(function (s) { observer.observe(s); });
 
+  var yearEl = document.getElementById('footer-year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
   var DEV_SINCE = new Date('2025-01-01T00:00:00');
 
   function formatUptime() {
